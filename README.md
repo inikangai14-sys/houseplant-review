@@ -9,12 +9,12 @@ Entry for the make.fun bounty **"Your Houseplant's One-Line Review of You"**
 
 ## The line
 
-> Three leaves left, two brown, one holding on out of spite — yet he still introduces me to guests as 'thriving'.
+> He named me Fern, forgot to water Fern, then bought a second Fern to keep me company; we are now a support group.
 
-111 characters, one line. The plant counts its own remaining leaves like a
-performance review — two brown, one stubborn — and the punchline turns on
-its owner: the human still presents the dying plant to guests as
-"thriving". Concrete numbers up front, ironic callback at the end, no advice.
+113 characters, one line. Three-beat escalation — the owner names the
+plant, forgets to water it, then buys a second Fern as company — and the
+closer lands on the punchline: the two neglected plants are now a support
+group. Concrete, specific to plants, no advice.
 
 ## Run it
 
