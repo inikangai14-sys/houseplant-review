@@ -9,8 +9,8 @@ Standard library only; deterministic output.
 import os
 
 LINE = (
-    "Three leaves left, two brown, one holding on out of spite \u2014 "
-    "yet he still introduces me to guests as 'thriving'."
+    "He named me Fern, forgot to water Fern, then bought a second Fern "
+    "to keep me company; we are now a support group."
 )
 
 
